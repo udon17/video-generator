@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated files
+temp/
+output/
+
+# AI model files
+*.onnx
+*.bin
+
+# Media files
+*.mp4
+*.wav
+*.mp3
+
+# Local settings
+.env
+.env.*
+config.local.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Backup files
+main_v*.py
+script_v*.json

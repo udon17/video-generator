@@ -1,0 +1,69 @@
+
+{
+    "title": "Absurd Question Lab",
+    "language": "ja",
+    "output": "final.mp4",
+    "subtitles": {
+      "enabled": true,
+      "font": "Meiryo",
+      "font_size": 24
+    },
+    "bgm": {
+      "enabled": true,
+      "file": "assets/bgm.wav",
+      "volume": 1.12
+    },
+    "scenes": [
+      {
+        "id": 1,
+        "image": "assets/motion_test.png",
+        "language": "ja",
+        "voice": 3,
+        "speed": 1.0,
+        "title": "くだらない難問研究所",
+        "effect": "zoom_in",
+        "fade_in": 0.5,
+        "se": {
+            "file": "assets/se.wav",
+            "volume": 0.25
+          },
+        "character": {
+            "file": "assets/doctor.png",
+            "position": "right",
+            "scale": 0.5
+        },
+        "text": "くだらない難問研究所へようこそ。今回は映像演出のテストを行います。"
+      },
+      {
+        "id": 2,
+        "image": "assets/motion_test.png",
+        "language": "en",
+        "voice": "af_heart",
+        "speed": 1.0,
+        "title": "Absurd Question Lab",
+        "effect": "pan_left",
+        "character": {
+        "file": "assets/doctor.png",
+        "position": "right",
+        "scale": 0.5
+      },
+        "text": "Welcome to the Absurd Question Lab. Today, we are testing our new animation system."
+      },
+      {
+        "id": 3,
+        "image": "assets/motion_test.png",
+        "language": "ja",
+        "voice": 2,
+        "speed": 1.0,
+        "effect": "none",
+        "fade_out": 1.0,
+        "character": {
+        "file": "assets/doctor.png",
+        "position": "right",
+        "scale": 0.5
+        },
+        "text": "これで映像演出のテストは終了です。ご視聴ありがとうございました。"
+      }
+    ]
+  }
+  

@@ -1,0 +1,49 @@
+
+{
+    "title": "Absurd Question Lab",
+    "language": "ja",
+    "output": "final.mp4",
+    "subtitles": {
+      "enabled": true,
+      "font": "Meiryo",
+      "font_size": 24
+    },
+    "bgm": {
+      "enabled": true,
+      "file": "assets/bgm.wav",
+      "volume": 0.12
+    },
+    "scenes": [
+      {
+        "id": 1,
+        "image": "assets/scene1.png",
+        "language": "ja",
+        "voice": 3,
+        "speed": 1.0,
+        "text": "くだらない難問研究所へようこそ。",
+        "se": {
+          "file": "assets/se.wav",
+          "volume": 0.25
+        }
+      },
+      {
+        "id": 2,
+        "image": "assets/scene2.png",
+        "language": "en",
+        "voice": "af_heart",
+        "speed": 1.0,
+        "text": "Welcome to the Absurd Question Lab."
+      },
+      {
+        "id": 3,
+        "image": "assets/scene3.png",
+        "language": "ja",
+        "voice": 2,
+        "speed": 1.0,
+        "text": "今日は猫が世界を支配できるか検証します。"
+      }
+    ]
+  }
+  
+  
+  
