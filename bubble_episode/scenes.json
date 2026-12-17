@@ -1,0 +1,68 @@
+[
+  {
+    "role": "narrator",
+    "text": "シャボン玉は凍るの？",
+    "frame": "frames/00.png",
+    "se": "sparkle"
+  },
+  {
+    "role": "researcher",
+    "text": "博士！ シャボン玉を南極で飛ばしたら、どうなるんですか？",
+    "frame": "frames/01.png",
+    "se": ""
+  },
+  {
+    "role": "professor",
+    "text": "いい質問じゃな。実は、シャボン玉も凍ることがあるんじゃよ。",
+    "frame": "frames/02.png",
+    "se": ""
+  },
+  {
+    "role": "researcher",
+    "text": "えっ！？ あんなに薄いシャボン玉がですか？",
+    "frame": "frames/03.png",
+    "se": "pop"
+  },
+  {
+    "role": "professor",
+    "text": "シャボン玉は、水を石けんの成分が取り囲んだ、とても薄い膜でできておる。",
+    "frame": "frames/04.png",
+    "se": ""
+  },
+  {
+    "role": "professor",
+    "text": "とても寒い場所では、シャボン玉が割れる前に、この水が凍ることがあるんじゃ。",
+    "frame": "frames/05.png",
+    "se": ""
+  },
+  {
+    "role": "professor",
+    "text": "すると、表面に小さな氷の結晶ができて、雪のような模様が広がっていくぞ。",
+    "frame": "frames/06.png",
+    "se": "sparkle"
+  },
+  {
+    "role": "researcher",
+    "text": "まるで、氷でできたクリスマスの飾りみたいですね！",
+    "frame": "frames/07.png",
+    "se": ""
+  },
+  {
+    "role": "professor",
+    "text": "ただし、凍っても割れやすいから、触ると壊れてしまうことがあるぞ。",
+    "frame": "frames/08.png",
+    "se": ""
+  },
+  {
+    "role": "professor",
+    "text": "身近なものにも、面白い科学が隠れているんじゃな。",
+    "frame": "frames/09.png",
+    "se": ""
+  },
+  {
+    "role": "narrator",
+    "text": "みんなも、身の回りの不思議を探してみよう！",
+    "frame": "frames/10.png",
+    "se": ""
+  }
+]

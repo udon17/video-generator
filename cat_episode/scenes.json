@@ -1,0 +1,100 @@
+[
+  {
+    "role": "narrator",
+    "text": "なぜ猫は狭い箱に入りたがるの？",
+    "reading": "なぜ猫は狭い箱に入りたがるの？",
+    "frame": "frames/00.png",
+    "se": "sparkle",
+    "layout": "title",
+    "background": "assets/cat_title.png"
+  },
+  {
+    "role": "researcher",
+    "text": "博士！ ふかふかのベッドがあっても、\n猫は段ボールに入っちゃいますよね？",
+    "reading": "はかせ！ ふかふかのベッドがあっても、猫は段ボールに入っちゃいますよね？",
+    "frame": "frames/01.png",
+    "se": "",
+    "layout": "dialogue",
+    "background": "assets/classroom.png",
+    "character": "assets/researcher.png"
+  },
+  {
+    "role": "professor",
+    "text": "実は猫にとって、狭い箱は\n安心できる場所なんじゃ。",
+    "reading": "実は猫にとって、狭い箱は安心できる場所なんじゃ。",
+    "frame": "frames/02.png",
+    "se": "",
+    "layout": "photo",
+    "background": "assets/cat_bed.png",
+    "caption_y": 270
+  },
+  {
+    "role": "professor",
+    "text": "周りを囲まれていると、\n敵から身を隠すことができるんじゃよ。",
+    "reading": "周りを囲まれていると、敵から身を隠すことができるんじゃよ。",
+    "frame": "frames/03.png",
+    "se": "",
+    "layout": "photo",
+    "background": "assets/cat_hiding.png",
+    "caption_y": 270
+  },
+  {
+    "role": "professor",
+    "text": "それに、箱の中は\n体の熱も逃げにくいんじゃ。",
+    "reading": "それに、箱の中は体の熱も逃げにくいんじゃ。",
+    "frame": "frames/04.png",
+    "se": "",
+    "layout": "photo",
+    "background": "assets/cat_warm.png",
+    "caption_y": 270
+  },
+  {
+    "role": "professor",
+    "text": "オランダでは、保護された猫に\n箱を与える実験が行われたんじゃ。",
+    "reading": "オランダでは、保護された猫に箱を与える実験が行われたんじゃ。",
+    "frame": "frames/05.png",
+    "se": "",
+    "layout": "dialogue",
+    "background": "assets/classroom.png",
+    "character": "assets/professor.png"
+  },
+  {
+    "role": "professor",
+    "text": "すると、箱がある猫のほうが、\n早くストレスが落ち着いたんじゃよ。",
+    "reading": "すると、箱がある猫のほうが、早くストレスが落ち着いたんじゃよ。",
+    "frame": "frames/06.png",
+    "se": "sparkle",
+    "layout": "photo",
+    "background": "assets/cat_study.png",
+    "note": "AI生成イメージ"
+  },
+  {
+    "role": "researcher",
+    "text": "なるほど！ 猫にとっては\n秘密基地なんですね！",
+    "reading": "なるほど！ 猫にとっては秘密基地なんですね！",
+    "frame": "frames/07.png",
+    "se": "pop",
+    "layout": "dialogue",
+    "background": "assets/classroom.png",
+    "character": "assets/researcher.png"
+  },
+  {
+    "role": "professor",
+    "text": "ワシも段ボールに入れば、\nストレスが減るかのう。",
+    "reading": "ワシも段ボールに入れば、ストレスが減るかのう。",
+    "frame": "frames/08.png",
+    "se": "",
+    "layout": "dialogue",
+    "background": "assets/classroom.png",
+    "character": "assets/professor.png"
+  },
+  {
+    "role": "researcher",
+    "text": "博士はまず部屋を\n片付けてください。",
+    "reading": "はかせはまず部屋を片付けてください。",
+    "frame": "frames/09.png",
+    "se": "",
+    "layout": "black",
+    "character": "assets/researcher.png"
+  }
+]

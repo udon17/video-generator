@@ -1,0 +1,15 @@
+{
+  "font": "NotoSansJP-VF.ttf",
+  "weight": 700,
+  "label_size": 38,
+  "body_size": 52,
+  "labels": {
+    "narrator": "ナレーター",
+    "researcher": "お豆腐研究員",
+    "professor": "博士"
+  },
+  "positions": {
+    "researcher": {"height": 920, "y": 660},
+    "professor": {"width": 690, "y": 802}
+  }
+}

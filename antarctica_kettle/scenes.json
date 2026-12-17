@@ -1,0 +1,162 @@
+[
+  {
+    "role": "narrator",
+    "text": "南極でやかんのお湯を注いだら、どうなるのでしょうか？",
+    "reading": "南極でやかんのお湯を注いだら、どうなるのでしょうか？",
+    "layout": "title",
+    "background": "assets/kettle_title.png",
+    "frame": "frames/00.png",
+    "se": ""
+  },
+  {
+    "role": "researcher",
+    "text": "博士！ 南極に到着しました！\nさっそくお湯を注いで\nみたいと思います！",
+    "reading": "はかせ！ 南極に到着しました！さっそくお湯を注いでみたいと思います！",
+    "layout": "photo",
+    "background": "assets/antarctic.png",
+    "frame": "frames/01.png",
+    "se": "",
+    "character": "assets/researcher.png",
+    "position": {
+      "width": 650,
+      "x": 30,
+      "y": 410
+    },
+    "kettle": {
+      "image": "assets/kettle.png",
+      "cx": 486,
+      "cy": 1190,
+      "width": 390,
+      "angle": 0
+    }
+  },
+  {
+    "role": "professor",
+    "text": "わざわざ南極まで行ったのか……。",
+    "reading": "わざわざ南極まで行ったのか……。",
+    "layout": "dialogue",
+    "background": "assets/classroom.png",
+    "frame": "frames/02.png",
+    "se": "",
+    "character": "assets/professor.png"
+  },
+  {
+    "role": "researcher",
+    "text": "すごいです博士！\nお湯の周りが真っ白になりました！",
+    "reading": "すごいですはかせ！お湯の周りが真っ白になりました！",
+    "layout": "photo",
+    "background": "assets/antarctic.png",
+    "frame": "frames/03.png",
+    "se": "",
+    "character": "assets/researcher.png",
+    "position": {
+      "width": 650,
+      "x": 30,
+      "y": 410
+    },
+    "kettle": {
+      "image": "assets/kettle.png",
+      "cx": 410,
+      "cy": 1138,
+      "width": 390,
+      "angle": -57
+    },
+    "note": "やけどの危険があります。まねしないでください。",
+    "stream": true,
+    "steam": {
+      "image": "assets/steam_effect.png",
+      "cx": 803,
+      "cy": 1010,
+      "width": 680,
+      "angle": 0
+    }
+  },
+  {
+    "role": "narrator",
+    "text": "極寒の空気中では、お湯から出た\n水蒸気が急激に冷やされ、\n小さな水滴や氷の粒になります。",
+    "reading": "極寒の空気中では、お湯から出た水蒸気が急激に冷やされ、小さな水滴や氷の粒になります。",
+    "layout": "photo",
+    "background": "assets/antarctic.png",
+    "frame": "frames/04.png",
+    "se": "",
+    "steam": {
+      "image": "assets/steam_effect.png",
+      "cx": 548,
+      "cy": 830,
+      "width": 1020,
+      "angle": 0
+    }
+  },
+  {
+    "role": "professor",
+    "text": "じゃが、お湯が空中で\nすべて凍るわけではない。\n地面に落ちてから凍る水もあるのじゃ。",
+    "reading": "じゃが、お湯が空中ですべて凍るわけではない。地面に落ちてから凍る水もあるのじゃ。",
+    "layout": "dialogue",
+    "background": "assets/classroom.png",
+    "frame": "frames/05.png",
+    "se": "",
+    "character": "assets/professor.png"
+  },
+  {
+    "role": "researcher",
+    "text": "ところで博士。\n南極で勝手にお湯を注いだら\n怒られますか？",
+    "reading": "ところではかせ。南極で勝手にお湯を注いだら怒られますか？",
+    "layout": "photo",
+    "background": "assets/antarctic.png",
+    "frame": "frames/06.png",
+    "se": "",
+    "character": "assets/researcher.png",
+    "position": {
+      "width": 690,
+      "y": 450
+    }
+  },
+  {
+    "role": "professor",
+    "text": "南極は国際的なルールで\n自然環境が守られておる。\nむやみに環境に手を加えてはいかんぞ。",
+    "reading": "南極は国際的なルールで自然環境が守られておる。むやみに環境に手を加えてはいかんぞ。",
+    "layout": "dialogue",
+    "background": "assets/classroom.png",
+    "frame": "frames/07.png",
+    "se": "",
+    "character": "assets/professor.png"
+  },
+  {
+    "role": "researcher",
+    "text": "博士、もう一つ問題が発生しました。",
+    "reading": "はかせ、もう一つ問題が発生しました。",
+    "layout": "photo",
+    "background": "assets/antarctic.png",
+    "frame": "frames/08.png",
+    "se": "",
+    "character": "assets/researcher.png",
+    "position": {
+      "width": 690,
+      "y": 450
+    },
+    "ice": true,
+    "followups": [
+      {
+        "role": "professor",
+        "text": "なんじゃ？",
+        "reading": "なんじゃ？",
+        "frame": "frames/08_2.png"
+      },
+      {
+        "role": "researcher",
+        "text": "足が地面にくっつきました。",
+        "reading": "足が地面にくっつきました。",
+        "frame": "frames/08_3.png",
+        "pause": 1.5
+      }
+    ]
+  },
+  {
+    "layout": "end",
+    "text": "研究員は現在、\n南極の一部となっています。",
+    "frame": "frames/09.png",
+    "se": "",
+    "duration": 3,
+    "bgm": false
+  }
+]

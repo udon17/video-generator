@@ -33,3 +33,6 @@ Desktop.ini
 # Backup files
 main_v*.py
 script_v*.json
+
+# Shared source audio
+!shared/sounds/*.wav
